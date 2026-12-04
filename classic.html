@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Faiz Ullah | Web developer, Founder of Prowortex</title>
+<meta name="description" content="Faiz Ullah, web developer and Founder and CTO of Prowortex. Web applications, WordPress, Shopify, Joomla, OpenCart and PHP projects, and Lead Engine.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#102a27;--muted:#52665f;--paper:#f7f5ef;--card:#fff;--line:#dcd8cc;--accent:#c4501b;--deep:#103c35}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font:16px/1.6 Inter,system-ui,Arial,sans-serif;background:var(--paper);color:var(--ink)}
+.in{max-width:1120px;margin:0 auto;padding:0 24px}
+a{color:inherit}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;line-height:1.12;font-weight:600}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:10px}
+section{padding:72px 0}
+.lead{color:var(--muted);max-width:640px;margin-bottom:32px}
+header{position:sticky;top:0;background:rgba(247,245,239,.94);border-bottom:1px solid var(--line);z-index:5}
+header .in{display:flex;justify-content:space-between;align-items:center;min-height:62px;gap:12px;flex-wrap:wrap}
+header nav a{margin-left:20px;text-decoration:none;font-weight:500;font-size:14px}
+.brand{font:600 20px Fraunces,Georgia,serif;text-decoration:none}
+.hero{display:grid;grid-template-columns:1.5fr 1fr;gap:48px;align-items:center;padding:80px 0 56px}
+h1{font-size:clamp(38px,6vw,66px)}
+.role{color:var(--accent);font-weight:700;margin-bottom:14px}
+.hero p.t{font-size:18px;color:var(--muted);margin:20px 0 28px;max-width:560px}
+.btn{display:inline-block;padding:13px 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid var(--ink);margin:0 10px 10px 0}
+.btn.p{background:var(--ink);color:#fff}
+.photo{width:100%;height:auto;max-width:360px;justify-self:center;aspect-ratio:1;border-radius:50% 50% 24px 24px;background:#fff;object-fit:cover;border:1px solid var(--line)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line)}
+.stats div{padding:22px 8px}.stats b{display:block;font:600 34px Fraunces,Georgia,serif}.stats span{color:var(--muted);font-size:14px}
+.dark{background:var(--deep);color:#fff}.dark .lead{color:#c8dcd6}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.prod{background:#fff;color:var(--ink);border-radius:20px;padding:30px}
+.prod h3{font-size:28px;margin-bottom:8px}.prod ul{margin:16px 0 20px 20px;color:var(--muted)}
+.prod a{font-weight:700;color:var(--accent)}
+.chips button{font:500 14px Inter,system-ui,sans-serif;padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);margin:0 8px 10px 0;cursor:pointer}
+.chips button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px;margin-top:20px}
+.work{display:block;background:var(--card);border:1px solid var(--line);border-radius:16px;overflow:hidden;text-decoration:none}
+.work[hidden]{display:none}
+.shot{display:block;height:230px;overflow:hidden;border-bottom:1px solid var(--line);background:#eee}
+.shot img{display:block;width:100%;height:100%;object-fit:cover;object-position:top;transition:object-position 3s ease}
+.work:hover img,.work:focus-visible img{object-position:bottom}
+.meta{display:block;padding:14px 16px 18px}.meta small{color:var(--accent);font-weight:700}.meta b{display:block;font-size:17px}.meta span{display:block;color:var(--muted);font-size:13px}
+.note{font-size:13px;color:var(--muted);margin-top:18px}
+.revs{columns:2;column-gap:20px}
+figure{break-inside:avoid;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:26px;margin-bottom:20px}
+figcaption{margin-top:16px;font-size:14px}figcaption span,figcaption a{display:block;color:var(--muted)}
+.sv{list-style:none;display:grid;grid-template-columns:1fr 1fr;column-gap:40px}
+.sv li{border-top:1px solid var(--line);padding:18px 0}.sv b{display:block;font-size:17px}.sv span{color:var(--muted)}
+footer{background:var(--ink);color:#fff;padding:64px 0}
+footer .btn{border-color:#fff}footer .btn.p{background:#fff;color:var(--ink)}
+footer p{color:#c8dcd6;margin:8px 0 24px}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding-top:40px}.photo{max-width:240px;order:-1}.two,.sv{grid-template-columns:1fr}.revs{columns:1}header nav a{margin:0 14px 0 0}section{padding:52px 0}.stats b{font-size:26px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.shot img{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="in"><a class="brand" href="#top">Faiz Ullah</a><nav><a href="#products">Products</a><a href="#work">Work</a><a href="#reviews">Reviews</a><a href="#services">Services</a><a href="#contact">Contact</a></nav></div></header>
+<main id="top">
+<div class="in">
+<div class="hero">
+<div><p class="role">Web developer · Founder &amp; CTO, Prowortex</p>
+<h1>I build websites, web applications and automations.</h1>
+<p class="t">8 years of web development for businesses on WordPress, Shopify, Joomla, OpenCart and custom PHP. Now building Prowortex and Lead Engine.</p>
+<a class="btn p" href="#work">See the work</a><a class="btn" href="#contact">Contact me</a></div>
+<img class="photo" src="assets/faiz.webp" alt="Faiz Ullah" width="600" height="600">
+</div>
+<div class="stats"><div><b>8</b><span>years of experience</span></div><div><b>250+</b><span>projects</span></div><div><b>20</b><span>sites shown here</span></div></div>
+</div>
+<section class="dark" id="products"><div class="in">
+<h2>What I'm building now</h2><p class="lead">My company and its products.</p>
+<div class="two">
+<article class="prod"><h3>Prowortex</h3><p>Automates the small business tasks that cost you customers, with tools that connect to what a business already uses. A person approves anything important.</p>
+<ul><li>AI automation and chatbots</li><li>Supervised AI agents</li><li>Custom software where no ready-made tool fits</li><li>Education Finance: fee and accounting software for schools that works without internet</li></ul>
+<a href="https://prowortex.com" target="_blank" rel="noopener">Visit prowortex.com</a></article>
+<article class="prod"><h3>Lead Engine</h3><p>Finds local business prospects and shows the evidence behind each one. Built and run by Prowortex.</p>
+<ul><li>Searches Google Maps by business type and location</li><li>Reads each business's website and contact details</li><li>Scores fit to your offer and shows the evidence</li><li>Sends unclear cases to a person for review</li><li>Exports to a spreadsheet</li></ul>
+<a href="https://prowortex.com/products/lead-engine" target="_blank" rel="noopener">See Lead Engine</a></article>
+</div></div></section>
+<section id="work"><div class="in">
+<h2>Web projects</h2><p class="lead">Point at a screenshot to scroll it. Select a card to open the site.</p>
+<div class="chips" role="group" aria-label="Filter projects"><button aria-pressed="true" data-f="all">All (20)</button><button aria-pressed="false" data-f="WordPress">WordPress (4)</button><button aria-pressed="false" data-f="Shopify">Shopify (2)</button><button aria-pressed="false" data-f="Joomla">Joomla (4)</button><button aria-pressed="false" data-f="OpenCart">OpenCart (1)</button><button aria-pressed="false" data-f="PHP and HTML">PHP and HTML (9)</button></div>
+<div class="grid"><a class="work" data-c="WordPress" href="http://katasa.ca/" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/katasa.ca.webp" alt="Screenshot of katasa.ca" loading="lazy" width="370" height="530"></span><span class="meta"><small>WordPress</small><b>katasa.ca</b><span>Theme development, plugin development and customisation</span></span></a><a class="work" data-c="WordPress" href="https://www.willship.com.au/" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/www.willship.com.au.webp" alt="Screenshot of Willship (AU)" loading="lazy" width="370" height="530"></span><span class="meta"><small>WordPress</small><b>Willship (AU)</b><span>Theme and plugin development</span></span></a><a class="work" data-c="WordPress" href="http://www.taya-re.sa" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/www.taya-re.sa.webp" alt="Screenshot of Taya-Re (SA)" loading="lazy" width="370" height="530"></span><span class="meta"><small>WordPress</small><b>Taya-Re (SA)</b><span>Theme and plugin development</span></span></a><a class="work" data-c="WordPress" href="https://leoalumni.org" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/leoalumni.org.webp" alt="Screenshot of Leo Alumni" loading="lazy" width="370" height="530"></span><span class="meta"><small>WordPress</small><b>Leo Alumni</b><span>Theme and plugin development</span></span></a><a class="work" data-c="Shopify" href="https://femmedecarriere.com" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/femmedecarriere.com.webp" alt="Screenshot of Femme de Carriere (CA)" loading="lazy" width="370" height="530"></span><span class="meta"><small>Shopify</small><b>Femme de Carriere (CA)</b><span>Theme and app customisation</span></span></a><a class="work" data-c="Shopify" href="http://ruglove.co.uk/" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/www.ruglove.co.uk.webp" alt="Screenshot of Ruglove (UK)" loading="lazy" width="370" height="530"></span><span class="meta"><small>Shopify</small><b>Ruglove (UK)</b><span>Theme, app customisation and store management</span></span></a><a class="work" data-c="Joomla" href="https://www.onychair.com/" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/www.onychair.com.webp" alt="Screenshot of Onyc Hair (US)" loading="lazy" width="370" height="530"></span><span class="meta"><small>Joomla</small><b>Onyc Hair (US)</b><span>Theme, plugins, modules and components</span></span></a><a class="work" data-c="Joomla" href="https://onychair.ng/" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/onychair.ng.webp" alt="Screenshot of Onyc Hair (NG)" loading="lazy" width="370" height="530"></span><span class="meta"><small>Joomla</small><b>Onyc Hair (NG)</b><span>Theme, plugins, modules and components</span></span></a><a class="work" data-c="Joomla" href="https://www.matuljitours.com/" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/www.matuljitours.com.webp" alt="Screenshot of Matulji Tours" loading="lazy" width="370" height="530"></span><span class="meta"><small>Joomla</small><b>Matulji Tours</b><span>Theme, plugins, modules and components</span></span></a><a class="work" data-c="Joomla" href="https://www.onychair.uk" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/www.onychair.uk.webp" alt="Screenshot of Onyc Hair (UK)" loading="lazy" width="370" height="530"></span><span class="meta"><small>Joomla</small><b>Onyc Hair (UK)</b><span>Theme, plugins, modules and components</span></span></a><a class="work" data-c="OpenCart" href="https://www.drnstore.com" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/www.drnstore.com.webp" alt="Screenshot of Drnstore" loading="lazy" width="370" height="530"></span><span class="meta"><small>OpenCart</small><b>Drnstore</b><span>Theme, plugins and modules</span></span></a><a class="work" data-c="PHP and HTML" href="http://live-interactive.com/" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/live-interactive.com.webp" alt="Screenshot of Live Interactive (SA)" loading="lazy" width="370" height="530"></span><span class="meta"><small>PHP and HTML</small><b>Live Interactive (SA)</b><span>UI/UX design, HTML5, CSS3, JavaScript, jQuery</span></span></a><a class="work" data-c="PHP and HTML" href="https://www.autotrader.co.uk/" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/www.autotrader.co.uk.webp" alt="Screenshot of Autotrader (UK)" loading="lazy" width="370" height="530"></span><span class="meta"><small>PHP and HTML</small><b>Autotrader (UK)</b><span>PHP template work, HTML5, CSS</span></span></a><a class="work" data-c="PHP and HTML" href="https://www.howtobreak80.com/" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/www.howtobreak80.com.webp" alt="Screenshot of How to Break 80" loading="lazy" width="370" height="530"></span><span class="meta"><small>PHP and HTML</small><b>How to Break 80</b><span>HTML, CSS, PHP template work, JavaScript, jQuery</span></span></a><a class="work" data-c="PHP and HTML" href="https://www.iconfilmequiprental.com" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/www.iconfilmequiprental.com.webp" alt="Screenshot of Icon Film Equipment Rental" loading="lazy" width="370" height="530"></span><span class="meta"><small>PHP and HTML</small><b>Icon Film Equipment Rental</b><span>HTML, CSS, PHP template work, JavaScript, jQuery</span></span></a><a class="work" data-c="PHP and HTML" href="https://www.lcgca.com" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/www.lcgca.com.webp" alt="Screenshot of LCGCA" loading="lazy" width="370" height="530"></span><span class="meta"><small>PHP and HTML</small><b>LCGCA</b><span>HTML, CSS, PHP template work, JavaScript, jQuery</span></span></a><a class="work" data-c="PHP and HTML" href="https://www.naturessungrown.com" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/www.naturessungrown.com.webp" alt="Screenshot of Nature&#x27;s Sun Grown" loading="lazy" width="370" height="530"></span><span class="meta"><small>PHP and HTML</small><b>Nature&#x27;s Sun Grown</b><span>HTML, CSS, PHP template work, JavaScript, jQuery</span></span></a><a class="work" data-c="PHP and HTML" href="https://www.nhknoodle.com" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/www.nhknoodle.com.webp" alt="Screenshot of NHK Noodle" loading="lazy" width="370" height="530"></span><span class="meta"><small>PHP and HTML</small><b>NHK Noodle</b><span>HTML, CSS, PHP template work, JavaScript, jQuery</span></span></a><a class="work" data-c="PHP and HTML" href="https://www.selftesttraining.com/" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/www.selftesttraining.com.webp" alt="Screenshot of Self Test Training" loading="lazy" width="370" height="530"></span><span class="meta"><small>PHP and HTML</small><b>Self Test Training</b><span>HTML, CSS, PHP template work, JavaScript, jQuery</span></span></a><a class="work" data-c="PHP and HTML" href="https://zestofmoringa.com/" target="_blank" rel="noopener"><span class="shot"><img src="assets/work/zestofmoringa.com.webp" alt="Screenshot of Zest of Moringa" loading="lazy" width="370" height="530"></span><span class="meta"><small>PHP and HTML</small><b>Zest of Moringa</b><span>HTML, CSS, PHP template work, JavaScript, jQuery</span></span></a></div>
+<p class="note">Earlier client work. Screenshots are from the original portfolio; live sites may have changed since. Names and marks belong to their owners.</p>
+</div></section>
+<section id="reviews"><div class="in"><h2>What clients said</h2><p class="lead">Quoted as written.</p><div class="revs"><figure><blockquote>Well done! Faiz and team for creating our membership e-commerce website. The website was created in WordPress &amp; WooCommerce using Elementor. This is impressive delivery and will definitely work with Faiz again in the near future.</blockquote><figcaption><b>Tebogo G. Tlhopane</b><span>Co-founder &amp; CEO At Biomuti (Pty) Ltd</span><a href="https://ctaa.org.za" target="_blank" rel="noopener">ctaa.org.za</a></figcaption></figure><figure><blockquote>He is incredibly talented developer. I cannot recommend highly enough. If you need shopify or word press development this is your guy. First class service and 5 star 100% quality work . Also a really nice guy to deal with always goes above and beyond to help . Without him my site would be a mess - he’s sorted site speed on Gtmetrix from 25 to 90 - the rest is shopify server issue. Along with customization and fixing bugs... This is the developer you need. Do not look elsewhere. Thank you</blockquote><figcaption><b>Robert Winstanley</b><span>Owner of Ruglove</span><a href="https://ruglove.co.uk" target="_blank" rel="noopener">ruglove.co.uk</a></figcaption></figure><figure><blockquote>Clear and precise communication in English. High level of autonomy, you can assign him tasks and he will report back when it’s done (and it is actually done!). Used their services multiple times. Great team and great knowledge on WordPress. If you have a website to do and you are on a budget, I would highly recommend this Seller.</blockquote><figcaption><b>Serge Bouissou</b><span>CTO Ryte Corp</span><a href="https://ryte.ai" target="_blank" rel="noopener">ryte.ai</a></figcaption></figure><figure><blockquote>Very good communication, very knowledgeable and helpful and has gone the extra mile to completing the task for me. All within the original time frame too which has surprised me as it was a difficult task with a lot of hurdles along the way. I received honest helpful communication. I will use his services again in the near future. Highly recommend to any one! Thanks!!!</blockquote><figcaption><b>Brain</b><span>Owner</span><a href="https://linkcompose.com/" target="_blank" rel="noopener">linkcompose.com</a></figcaption></figure><figure><blockquote>I highly commenced Faiz, he is very professional, easy to work with. The task was given to him he did it in committed time frame; he was super helpful and flexible. Whoever looking for web development professional services, he is the best option, wish him good luck and recommend him highly</blockquote><figcaption><b>Bilal Malik</b><span>CTO</span><a href="https://circlrcareclinic.com" target="_blank" rel="noopener">circlrcareclinic.com</a></figcaption></figure></div></div></section>
+<section id="services"><div class="in"><h2>Services</h2><p class="lead">What I can take on.</p><ul class="sv"><li><b>Custom web applications</b><span>PHP and Laravel: admin panels, APIs, payment gateways and MySQL.</span></li><li><b>Front end</b><span>HTML, CSS, JavaScript and jQuery. Responsive layouts and design-file to HTML.</span></li><li><b>WordPress</b><span>Themes, plugins, page builders, payment gateways and Google Maps integration.</span></li><li><b>Online stores</b><span>Shopify and OpenCart themes, apps, checkout, payments and shipping.</span></li><li><b>Databases</b><span>MySQL, SQL and SQLite: bug fixing and reports.</span></li><li><b>SEO and marketing</b><span>On-page and off-page SEO and social media marketing.</span></li><li><b>Graphic design</b><span>Illustrator, Photoshop and CorelDraw.</span></li></ul></div></section>
+</main>
+<footer id="contact"><div class="in"><h2>Have a project?</h2><p>Tell me what you need and what is not working today.</p>
+<a class="btn p" href="mailto:admin@prowortex.com">admin@prowortex.com</a><a class="btn" href="https://prowortex.com/contact" target="_blank" rel="noopener">Contact form</a>
+<p style="margin:28px 0 0;font-size:13px">© Faiz Ullah</p></div></footer>
+<script>
+document.querySelectorAll('.chips button').forEach(function(b){b.addEventListener('click',function(){
+document.querySelectorAll('.chips button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});
+document.querySelectorAll('.work').forEach(function(w){w.hidden=b.dataset.f!=='all'&&w.dataset.c!==b.dataset.f});
+});});
+</script>
+</body>
+</html>
